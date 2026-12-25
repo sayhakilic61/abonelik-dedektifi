@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Ekstrendeki unutulmuş abonelikleri, sessiz zamları ve çift çekimleri bulur. Dosyan cihazından çıkmaz.">
+<title>Abonelik Dedektifi</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>Abonelik Dedektifi</h1>
+    <p class="lead">Ekstreni bırak; unuttuğun abonelikleri, sessizce gelen zamları ve iki kez çekilen ödemeleri göstersin.</p>
+    <div id="drop" class="drop">
+      <div class="actions">
+      <input id="file" type="file" accept=".csv,.txt,.tsv,text/csv">
+      <label class="btn main" for="file">Ekstre seç (CSV)</label>
+      <button id="demo" class="btn" type="button">Örnekle dene</button>
+      </div>
+      <p class="privacy">Dosyan bu cihazda okunur, hiçbir yere gönderilmez. İnterneti kapatıp da kullanabilirsin.</p>
+    </div>
+    <p id="msg" class="msg" role="status"></p>
+  </header>
+
+  <section id="out" class="out" hidden>
+    <aside class="receipt" aria-labelledby="r-title">
+      <h2 id="r-title">Abonelik fişi</h2>
+      <p id="r-range" class="r-range"></p>
+      <ul id="r-lines"></ul>
+      <dl class="r-total">
+        <div><dt>Ayda</dt><dd id="r-month"></dd></div>
+        <div class="big"><dt>Yılda</dt><dd id="r-year"></dd></div>
+      </dl>
+      <p id="r-cut" class="r-cut"></p>
+      <button id="ics" class="btn" type="button">Yenilemeleri takvime ekle (.ics)</button>
+    </aside>
+    <div class="findings">
+      <section id="s-alerts"><h2>Bakman gerekenler</h2><ul id="alerts" class="alerts"></ul></section>
+      <section id="s-subs"><h2>Düzenli çekimler</h2><p class="hint">Her nokta bir çekim. Artık kullanmadıklarının işaretini kaldır; fiş yeniden hesaplanır.</p><ul id="subs" class="rows"></ul></section>
+      <section id="s-ended"><h2>Bitmiş görünenler</h2><ul id="ended" class="rows"></ul></section>
+      <section id="s-inst"><h2>Süren taksitler</h2><ul id="inst" class="plain"></ul></section>
+      <p id="foot" class="hint"></p>
+      <button id="flip" class="btn" type="button">Harcamalar ters mi göründü? Artı/eksi yönünü değiştir</button>
+    </div>
+  </section>
+</main>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
