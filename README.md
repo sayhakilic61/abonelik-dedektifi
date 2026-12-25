@@ -1,7 +1,7 @@
 # Abonelik Dedektifi
 
 ![CI](https://github.com/sayhakilic61/abonelik-dedektifi/actions/workflows/ci.yml/badge.svg)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Lisans](https://img.shields.io/badge/Lisans-T%C3%BCm%20Haklar%C4%B1%20Sakl%C4%B1-8A2BE2)
 ![Bağımlılık: 0](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-0-0b5563.svg)
 
 Banka ya da kart ekstreni (CSV) bırakırsın; **unuttuğun abonelikleri, sessizce gelen zamları ve iki kez çekilen ödemeleri** gösterir. Dosya tarayıcıda okunur, hiçbir yere gönderilmez.
@@ -70,4 +70,4 @@ Denemek için [`ornek/ornek-ekstre.csv`](ornek/ornek-ekstre.csv) hazır. İçind
 
 ## Lisans
 
-[MIT](LICENSE)
+**Tüm Hakları Saklıdır.** Kod yalnızca görüntüleme ve inceleme içindir; yazılı izin olmadan kopyalanamaz, değiştirilemez, dağıtılamaz veya başka projelerde kullanılamaz. Ayrıntılar ve FSEK uyarısı: [LICENSE](LICENSE). Canlı sayfayı kullanmak serbesttir.
